@@ -1,0 +1,15 @@
+# Core GUI + plotting
+PyQt5>=5.15
+matplotlib>=3.5
+
+# Data
+numpy>=1.22
+pandas>=1.4
+
+# File format support
+Pillow>=9.0          # PNG, JPG, basic TIFF
+tifffile>=2022.2     # 16-bit / multi-page TIFF (recommended for tomography)
+h5py>=3.6            # HDF5 / NeXus
+mrcfile>=1.4         # MRC / REC (electron tomography)
+openpyxl>=3.0        # Excel
+fabio>=2022.3        # EDF (ESRF beamline format)  — optional
